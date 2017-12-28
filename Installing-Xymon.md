@@ -19,7 +19,7 @@ RHEL6 has all of the necessary tools except fping included in the core distribut
 `./configure --server`
 `make && make install`
 
-Copy rpm/xymon-init.d to /etc/init.d/xymon and make sure it is executable. Edit /etc/init.d/xymon and change "/usr/lib/xymon" in the DAEMON line to the directory where you installed Xymon - e.g. "/home/xymon".
+Copy `rpm/xymon-init.d `to `/etc/init.d/xymon` and make sure it is executable. Edit `/etc/init.d/xymon` and change `/usr/lib/xymon` in the DAEMON line to the directory where you installed Xymon - e.g. `/home/xymon`.
 
 Configure Apache with the Xymon definitions:
 `ln -s /home/xymon/server/etc/xymon-apache.conf /etc/httpd/conf.d/`
