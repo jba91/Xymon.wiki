@@ -3,9 +3,12 @@
 RHEL6 has all of the necessary tools except fping included in the core distribution.
 
 `groupadd xymon`
+
 Make a group called "Xymon"
 
 `useradd -g xymon -m xymon`
+
+
 Create a user, "xymon", create a group called "xymon" and make the home directory `/home/xymon`.
 
 `yum install gcc make`
