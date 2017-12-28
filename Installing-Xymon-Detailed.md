@@ -8,11 +8,13 @@ Make a group called "Xymon"
 
 `useradd -g xymon -m xymon`
 
-
 Create a user, "xymon", create a group called "xymon" and make the home directory `/home/xymon`.
 
 `yum install gcc make`
-Install gcc make
+
+Install gcc make. GCC is a compiler written in C++ produced by GNU project supporting various programming languages. 
+
+
 
 `wget http://fping.org/dist/fping-3.2.tar.gz`
 `tar zxf fping-3.2.tar.gz`
