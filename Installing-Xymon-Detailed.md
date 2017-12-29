@@ -25,13 +25,28 @@ Extract the files using the **tar** command
 
 The tar command on Linux is often used to create .tar.gz or .tgz archive files, also called “tarballs.” This command has a large number of options, but you just need to remember a few letters to quickly create archives with tar. The tar command can extract the resulting archives, too.
 
-
+Change to fping-3.2 directory
 `cd fping-3.2`
+
+Run `configure` 
+
 `./configure`
+
+
 `make && make install`
 `cd ..`
 
+install pcre-devel openssl-devel openldap-devel rrdtool-devel
 `yum install pcre-devel openssl-devel openldap-devel rrdtool-devel`
+
+Installing PCRE or Pearl Compatible Regular Expressions.
+
+openssl - a software library that secure communications over computer networks against eavesdropping or need to identify the party on the other end. A general purpose cryptography library.
+
+openldap software which is an open source implementation of LDAP or Lightweight Directory Access Protocol is a software protocol for enabling anyone to locate organizations, individuals, and other resources such as files and devices in a network, whether on the public Internet or on a corporate intranet.
+
+rrdtool - RRDtool or Round Robin Database Tool is the OpenSource industry standard, high performance data logging and graphing system for time series data. RRDtool can be easily integrated in shell scripts, perl, python, ruby, lua or tcl applications.
+
 `cd xymon-4.3.10`
 `./configure --server`
 `make && make install`
