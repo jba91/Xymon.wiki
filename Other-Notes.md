@@ -10,3 +10,7 @@ added `GATEWAY=192.168.1.1` which is my home's default gateway to the internet.
 
 A default gateway is a remote host or router that your Linux host forwards traffic to when the destination IP address of outgoing traffic does not match any route in your local routing table. Configuring a default gateway on CentOS is quite straightforward.
 
+Figure out how to get Yum to work and Telnet to work. Test if Port 80 can reach the Repo server. 
+
+Use `clean all` to clear all cache and repositories and then you'll be able to `yum update`.
+
