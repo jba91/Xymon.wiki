@@ -47,11 +47,37 @@ openldap software which is an open source implementation of LDAP or Lightweight 
 
 rrdtool - RRDtool or Round Robin Database Tool is the OpenSource industry standard, high performance data logging and graphing system for time series data. RRDtool can be easily integrated in shell scripts, perl, python, ruby, lua or tcl applications.
 
+
+Before changing to xymon-current-version, you first have to download its source files first.
+`# wget http://sourceforge.net/projects/xymon/files/latest/download`
+
+Extract the files
+# tar -zxvf download
+
+Make directory 
+# mkdir /usr/local/xymon
+
+Changing owner
+# chown xymon:apache xymon
+
+
+# cd xymon-4.3.20/
+# ./configure
+
+Configuration script for Xymon
+
+This script asks a few questions and builds a Makefile to compile Xymon
+
+`Checking your make-utility`
+`Checking pre-requisites for building Xymon`
+
 `cd xymon-4.3.10`
 `./configure --server`
 `make && make install`
 
+
 Copy `rpm/xymon-init.d `to `/etc/init.d/xymon` and make sure it is executable. Edit `/etc/init.d/xymon` and change `/usr/lib/xymon` in the DAEMON line to the directory where you installed Xymon - e.g. `/home/xymon`.
+
 
 Configure Apache with the Xymon definitions:
 `ln -s /home/xymon/server/etc/xymon-apache.conf /etc/httpd/conf.d/`
