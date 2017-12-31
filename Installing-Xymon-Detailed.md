@@ -44,3 +44,15 @@ This script asks a few questions and builds a Makefile to compile Xymon
 Checking your make-utility
 Checking pre-requisites for building Xymon
 
+## Step 6 : Install Xymon
+`make`
+`make install`
+
+## Step 7: Start Xymon
+Go to where xymon.sh is in the example case its in /usr/local/xymon/server/bin/xymon.sh
+`/usr/local/xymon/server/bin/xymon.sh start`
+Xymon started
+
+## Step 8: Concatenate Config file
+
+`# cat /usr/local/xymon/server/etc/xymon-apache.conf >> /etc/httpd/conf/httpd.conf`
