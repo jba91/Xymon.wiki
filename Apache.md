@@ -7,4 +7,12 @@ Make Apache listen on port 80
 `cd /etc/httpd/conf/http.conf`
 
 Make Apache listen on port 80
+
 `LISTEN ipaddress:80`
+
+Set DocumentRoot 
+
+`vi /etc/httpd/conf/httpd.conf`
+
+`DocumentRoot = "/usr/local/xymon/server/www/html`
+
