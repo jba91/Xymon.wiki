@@ -3,6 +3,9 @@
 
 Tried Pinging to Google.com and said network unreachable.
 
+Clean cache
+`yum clean all`
+
 VM wasn't able to reach out since there was no default gateway defined and was only able to communicate locally. So in order to set a default gateway permanently on CentOS
 
 go to /etc/sysconfig/network and vi "network" 
