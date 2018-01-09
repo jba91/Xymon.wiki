@@ -20,3 +20,9 @@ Figure out how to get Yum to work and Telnet to work. Test if Port 80 can reach 
 
 Use `clean all` to clear all cache and repositories and then you'll be able to `yum update`.
 
+DNS Domain Name System
+* a protocol within the set of standards for how computers exchange data in the internet. 
+* It's basic job is to turn a user-friendly domain name like "example.com" into an IP address that computers can identify each other with. 
+* Computers and other network devices on the internet use an IP address to route your request to the site you're trying to reach; similar to calling a telephone number to reach 
+* But instead of relying on an address book, DNS does the job for you. You connect through a Domain Name Server or DNS server.
+* The Computer
